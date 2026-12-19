@@ -1,7 +1,5 @@
-@"
-venv/
+﻿venv/
 __pycache__/
 .pytest_cache/
 .env
 *.bak
-"@ | Set-Content -Path .gitignore -Encoding utf8
